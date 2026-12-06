@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms clupea_schooling_nodes_reentrancy_blocked
+#print axioms clupea_schooling_nodes_underpaid_rejected
+#print axioms clupea_schooling_nodes_zero_owner_rejected
+#print axioms clupea_schooling_nodes_mint_preserves_cap
+#print axioms clupea_schooling_nodes_mint_conserves_supply_diff
+end LeanVerify
